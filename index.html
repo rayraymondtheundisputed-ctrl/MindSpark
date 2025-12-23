@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Arithmetrix Prime</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <h1>⚡ Arithmetrix Prime</h1>
+    <p class="tagline">Train your mind. Earn your power.</p>
+
+    <div class="user">
+      <input id="nameInput" placeholder="Enter nickname">
+      <button onclick="saveName()">Start</button>
+    </div>
+
+    <p id="welcome"></p>
+
+    <div class="stats">
+      <div>⭐ Points: <span id="points">0</span></div>
+      <div>⏱ Time: <span id="time">10</span>s</div>
+    </div>
+
+    <div class="card">
+      <p id="question"></p>
+      <button id="btn0" onclick="checkAnswer(0)"></button>
+      <button id="btn1" onclick="checkAnswer(1)"></button>
+    </div>
+
+    <button class="ad-btn" onclick="doublePoints()">📺 Watch Ad → Double Points</button>
+
+    <footer>
+      <p><strong>Arithmetrix Prime Site</strong></p>
+      <p class="quote">“Small steps taken daily create extraordinary futures.”</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
