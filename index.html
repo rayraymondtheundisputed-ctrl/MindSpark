@@ -1,39 +1,65 @@
-<!DOCTYPE html>
+    <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <title>Arithmetrix Prime</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <div class="app">
 
-    <h1>⚡ Arithmetrix Prime</h1>
-    <p class="tagline">Train your mind. Earn your power.</p>
+    <!-- Header -->
+    <header>
+      <h1 class="title">⚡ Arithmetrix <span>Prime</span></h1>
+      <p class="tagline">Train your mind • Earn your power</p>
+    </header>
 
+    <!-- User Section -->
     <div class="user">
-      <input id="nameInput" placeholder="Enter nickname">
-      <button onclick="saveName()">Start</button>
+      <input id="nameInput" placeholder="Enter nickname" maxlength="12">
+      <button class="primary-btn" onclick="saveName()">🚀 Start Game</button>
     </div>
 
-    <p id="welcome"></p>
+    <p id="welcome" class="welcome"></p>
 
+    <!-- Stats -->
     <div class="stats">
-      <div>⭐ Points: <span id="points">0</span></div>
-      <div>⏱ Time: <span id="time">10</span>s</div>
+      <div class="stat-card">
+        ⭐ Points
+        <span id="points">0</span>
+      </div>
+
+      <div class="stat-card">
+        ⏱ Time
+        <span id="time">10</span>s
+      </div>
     </div>
 
+    <!-- Question Card -->
     <div class="card">
-      <p id="question"></p>
-      <button id="btn0" onclick="checkAnswer(0)"></button>
-      <button id="btn1" onclick="checkAnswer(1)"></button>
+      <p id="question" class="question">Press Start to Begin</p>
+
+      <div class="options">
+        <button id="btn0" class="option-btn" onclick="checkAnswer(0)">Option A</button>
+        <button id="btn1" class="option-btn" onclick="checkAnswer(1)">Option B</button>
+      </div>
     </div>
 
-    <button class="ad-btn" onclick="doublePoints()">📺 Watch Ad → Double Points</button>
+    <!-- Ad Button -->
+    <button class="ad-btn" onclick="doublePoints()">
+      📺 Watch Ad <span>×2 Points</span>
+    </button>
 
+    <!-- Footer -->
     <footer>
-      <p><strong>Arithmetrix Prime Site</strong></p>
+      <p class="brand">Arithmetrix Prime</p>
       <p class="quote">“Small steps taken daily create extraordinary futures.”</p>
     </footer>
 
@@ -41,4 +67,4 @@
 
   <script src="script.js"></script>
 </body>
-</html>
+  </html>
